@@ -80,6 +80,8 @@ const GROUPS = {
     { match: 'gitlab:release', file: 'branches-tags', title: 'Branches, tags, and releases' },
     { match: 'gitlab:ci', file: 'cicd', title: 'CI/CD' },
     { match: 'gitlab:project', file: 'projects', title: 'Projects' },
+    { match: 'gitlab:user', file: 'users-groups', title: 'Users and groups' },
+    { match: 'gitlab:group', file: 'users-groups', title: 'Users and groups' },
     { match: 'gitlab:search', file: 'search', title: 'Search' },
     { match: 'gitlab:mcp', file: 'mcp', title: 'MCP server' },
   ],
