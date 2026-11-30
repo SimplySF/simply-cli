@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [0.8.0](https://github.com/SimplySF/simply-cli/compare/%40simplysf%2Fsimply-cli%400.7.0...%40simplysf%2Fsimply-cli%400.8.0) (2026-11-30)
+
+### Features
+
+- **simply-cli:** host simply-gitlab 0.13 ([#62](https://github.com/SimplySF/simply-cli/issues/62)) ([ff32245](https://github.com/SimplySF/simply-cli/commit/ff32245f2b24f011be90325d428a2684052106d8)), closes [simply-gitlab#65](https://github.com/simply-gitlab/issues/65)
+
 # [0.7.0](https://github.com/SimplySF/simply-cli/compare/%40simplysf%2Fsimply-cli%400.6.3...%40simplysf%2Fsimply-cli%400.7.0) (2026-11-12)
 
 ### Features
